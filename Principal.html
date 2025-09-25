@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A.R. Produce & Trucking Corp.</title>
+    <meta
+      name="description"
+      content="A.R. Produce & Trucking Corp. - Fresh fruits and vegetables, quality you can trust."
+    />
+    <meta content="Frutas importadas, variedad de frutas, frutas exoticas" />
+    <meta
+      property="og:description"
+      content="Exportamos calidad desde Colombia para el mundo. Especializados en limón Tahití y aguacate Hass."
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css"
+    />
+
+    <!-- Preload de fuentes críticas -->
+    <link
+      rel="preload"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+    /></noscript>
+
+    <!-- Preconnect para recursos externos -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link rel="preconnect" href="https://www.google.com" />
+
+    <!-- Hojas de estilo -->
+    <link rel="stylesheet" href="css/Decorations.css" />
+    <link rel="stylesheet" href="css/Main.css" />
+    <link rel="stylesheet" href="css/Form.css" />
+    <link rel="stylesheet" href="css/AboutUs.css" />
+    <link rel="stylesheet" href="css/MissionVision.css" />
+    <link rel="stylesheet" href="css/Products.css" />
+    <link rel="stylesheet" href="css/Assurance.css" />
+    <link rel="stylesheet" href="css/Contact.css" />
+    <link rel="stylesheet" href="css/Footer.css" />
+  </head>
+  <body>
+    <!-- Slogan superior -->
+    <div class="slogan-bar" data-i18n="slogan"></div>
+    <img src="img/Deco/hojita.png" alt="Hoja" class="deco-hojita-slogan" />
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo-container">
+          <img src="img/LogoAr.png" alt="Logo" class="logo" />
+        </div>
+
+        <div class="nav-links">
+          <a href="#main" class="nav-link" data-i18n="home">Home</a>
+          <a href="#about" class="nav-link" data-i18n="about">About Us</a>
+
+          <a href="#products" class="nav-link" data-i18n="products">Products</a>
+          <a href="#assurance" class="nav-link" data-i18n="assurance"
+            >Assurance</a
+          >
+          <a href="#contact" class="nav-link" data-i18n="contact">Contact</a>
+
+          <div class="language-dropdown">
+            <button class="language-btn">
+              <img src="img/ES.png" alt="ES" class="language-flag" />
+              <span>ES</span>
+            </button>
+            <div class="language-content">
+              <a href="#" data-lang="es">
+                <img src="img/ES.png" alt="ES" class="language-flag" />
+                <span>ES</span>
+              </a>
+              <a href="#" data-lang="en">
+                <img src="img/euu.png" alt="EN" class="language-flag" />
+                <span>EN</span>
+              </a>
+              <a href="#" data-lang="fr">
+                <img src="img/francia.png" alt="FR" class="language-flag" />
+                <span>FR</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Sección Main -->
+    <section id="main" class="main-section">
+      <div class="slider-container">
+        <div class="slider">
+          <button
+            class="slider-arrow slider-arrow-left"
+            aria-label="Previous slide"
+          >
+            <i class="bi bi-chevron-left"></i>
+          </button>
+
+          <div class="slides-wrapper">
+            <div class="slide active">
+              <img src="img/img1.2.jpg" alt="Main image 1" />
+              <div class="slide-content">
+                <h1 class="slide-title" data-i18n="slide1_title">
+                  Innovative Solutions
+                </h1>
+                <p class="slide-subtitle" data-i18n="slide1_subtitle">
+                  Discover how we can transform your business with cutting-edge
+                  technology
+                </p>
+                <div class="slide-btn-container">
+                  <!-- Contact button that redirects to #contact -->
+                  <a href="#contact" class="slide-btn" data-i18n="contact_btn">
+                    Contact
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="slide">
+              <img src="img/img2.jpg" alt="Main image 2" />
+              <div class="slide-content">
+                <h1 class="slide-title" data-i18n="slide2_title">
+                  Quality Products
+                </h1>
+                <p class="slide-subtitle" data-i18n="slide2_subtitle">
+                  Designed to exceed your expectations and needs
+                </p>
+                <div class="slide-btn-container">
+                  <!-- Products button that redirects to #products -->
+                  <a
+                    href="#products"
+                    class="slide-btn"
+                    data-i18n="products_btn"
+                  >
+                    Products
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="slider-arrow slider-arrow-right"
+            aria-label="Next slide"
+          >
+            <i class="bi bi-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Features -->
+      <div class="features">
+        <div class="feature">
+          <i class="bi bi-truck feature-icon"></i>
+          <h3 data-i18n="deliveries_title">Reliable deliveries</h3>
+          <p data-i18n="deliveries_text">
+            with secure routes and guaranteed timely arrival.
+          </p>
+        </div>
+        <div class="feature">
+          <i class="bi bi-award feature-icon"></i>
+          <h3 data-i18n="quality_title">Guaranteed quality</h3>
+          <p data-i18n="quality_text">Products handpicked from the fields</p>
+        </div>
+        <div class="feature">
+          <i class="bi bi-globe feature-icon"></i>
+          <h3 data-i18n="export_title">International exportation</h3>
+          <p data-i18n="export_text">with adherence to sanitary standards.</p>
+        </div>
+      </div>
+
+      <!-- Decoraciones -->
+      <img src="img/Deco/Aguacate.webp" alt="Aguacate" class="deco aguacate" />
+
+      <img
+        src="img/Deco/decoraAmarillo.png"
+        alt="Deco Amarillo"
+        class="deco amarillo"
+      />
+      <img
+        src="img/Deco/Hojanaranja.png"
+        alt="Hoja Naranja"
+        class="deco hojaNaranja"
+      />
+      <img src="img/Deco/hojita3.png" alt="Hoja 3" class="deco hojita3" />
+      <img src="img/Deco/hojita4.png" alt="Hoja 4" class="deco hojita4" />
+      <img src="img/Deco/platano.png" alt="Plátano" class="deco platano" />
+      <img src="img/Deco/Puntitos.png" alt="Puntitos" class="deco puntitos" />
+      <img src="img/Deco/zigzag.webp" alt="Zigzag" class="deco zigzag" />
+    </section>
+
+    <!-- Otras secciones (AboutUs, MissionVision, etc.) -->
+    <section id="about" class="about-section">
+      <!-- Contenido existente -->
+
+      <div class="about-container">
+        <div class="about-content">
+          <h2 class="about-title" data-i18n="about.title">About Us</h2>
+          <h3 class="about-subtitle" data-i18n="about.subtitle">
+            A.R. Produce & Trucking Corp. Founded in 2001
+          </h3>
+
+          <div class="about-text">
+            <p data-i18n="about.paragraph1">
+              It is a small family business, initially founded with the idea of
+              packing avocados as our only commodity.
+            </p>
+            <p data-i18n="about.paragraph2">
+              After establishing the River brand in the market, many of our
+              customers expressed a desire for the same quality and services
+              from our company in various other commodities. This led to our
+              transformation into a company that now encompasses over 45
+              commodities.
+            </p>
+          </div>
+        </div>
+        <!-- Decoraciones -->
+        <div class="decoraciones">
+          <img
+            src="img/Deco/hojita3.png"
+            alt="Hoja pequeña"
+            class="deco hojita3"
+          />
+          <img
+            src="img/Deco/hojita4.png"
+            alt="Hoja mediana"
+            class="deco hojita4"
+          />
+
+          <img
+            src="img/Deco/decoraAmarillo.png"
+            alt="Deco Amarillo"
+            class="deco amarillo"
+          />
+          <img src="img/Deco/platano.png" alt="Plátano" class="deco platano" />
+        </div>
+
+        <div class="about-carousel">
+          <div class="carousel-container">
+            <button
+              class="carousel-arrow carousel-arrow-left"
+              aria-label="Previous image"
+            >
+              <i class="bi bi-chevron-left"></i>
+            </button>
+
+            <div class="carousel-slides">
+              <div class="carousel-slide active">
+                <img
+                  src="img/aloeABOUT.jpg"
+                  alt="About us image 1"
+                  data-i18n="about.image1_alt"
+                />
+              </div>
+              <div class="carousel-slide">
+                <img
+                  src="img/AguacateAbout.jpg"
+                  alt="About us image 2"
+                  data-i18n="about.image2_alt"
+                />
+              </div>
+              <div class="carousel-slide">
+                <img
+                  src="img/fruta2About.jpg"
+                  alt="About us image 3"
+                  data-i18n="about.image3_alt"
+                />
+              </div>
+              <div class="carousel-slide">
+                <img
+                  src="img/frutaAbout.jpg"
+                  alt="About us image 4"
+                  data-i18n="about.image4_alt"
+                />
+              </div>
+              <div class="carousel-slide">
+                <img
+                  src="img/limonesAbout.jpg"
+                  alt="About us image 5"
+                  data-i18n="about.image5_alt"
+                />
+              </div>
+            </div>
+
+            <button
+              class="carousel-arrow carousel-arrow-right"
+              aria-label="Next image"
+            >
+              <i class="bi bi-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mission" class="mission-section">
+      <!-- Contenido existente -->
+
+      <div class="mission-vision-container">
+        <!-- Misión -->
+        <div class="mission-vision-item">
+          <div class="card-icon">
+            <i class="bi bi-bullseye" data-i18n="mission_icon"></i>
+          </div>
+          <h2 data-i18n="mission_title">Mission</h2>
+          <div class="mission-vision-card mission-card">
+            <p data-i18n="mission_text">
+              To deliver exceptional agricultural products that adhere to the
+              highest packaging, traceability, and service standards. We are
+              dedicated to establishing robust, responsible, and sustainable
+              business partnerships with growers and buyers, thereby supporting
+              the growth of family farming.
+            </p>
+          </div>
+        </div>
+
+        <!-- Visión -->
+        <div class="mission-vision-item">
+          <div class="card-icon">
+            <i class="bi bi-eye" data-i18n="vision_icon"></i>
+          </div>
+          <h2 data-i18n="vision_title">Vision</h2>
+          <div class="mission-vision-card vision-card">
+            <p data-i18n="vision_text">
+              To establish ourselves as a prominent player in the market of
+              diverse agricultural commodities. Our commitment to maintaining
+              the exceptional quality standards that have defined our brand,
+              coupled with our unwavering dedication to continuous portfolio
+              expansion, integrity, innovation, and social responsibility, will
+              drive our success.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- Decoraciones -->
+      <div class="decoraciones">
+        <img
+          src="img/Deco/hojita3.png"
+          alt="Hoja pequeña"
+          class="deco hojita1"
+        />
+        <img
+          src="img/Deco/hojita4.png"
+          alt="Hoja mediana"
+          class="deco hojita2"
+        />
+        <img src="img/Deco/Puntitos.png" alt="Puntitos" class="deco puntitos" />
+        <img
+          src="img/Deco/decoEstrellita.png"
+          alt="Decoración Estrellita"
+          class="deco estrellita"
+        />
+        <img
+          src="img/Deco/passionDeco.png"
+          alt="Decoración Maracuyá"
+          class="deco passion"
+        />
+        <img
+          src="img/Deco/mameyDeco.png"
+          alt="Decoración Mamey"
+          class="deco mamey"
+        />
+      </div>
+    </section>
+    <!-- Otras secciones (AboutUs, MissionVision, etc.) -->
+    <section id="products" class="products-section">
+      <div class="products-container">
+        <div class="products-content">
+          <h2 class="section-title" data-i18n="products_title">Products</h2>
+
+          <div class="filter-buttons">
+            <button
+              class="filter-btn active"
+              data-filter="all"
+              data-i18n="filter_all"
+            >
+              All
+            </button>
+            <button
+              class="filter-btn"
+              data-filter="fruits"
+              data-i18n="filter_fruits"
+            >
+              Fruits
+            </button>
+            <button
+              class="filter-btn"
+              data-filter="vegetables"
+              data-i18n="filter_vegetables"
+            >
+              Vegetables
+            </button>
+          </div>
+
+          <div class="products-scroll-container">
+            <div class="products-grid">
+              <!-- Elimina el ejemplo estático si generas todo dinámicamente con JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Decoraciones -->
+      <div class="decoraciones">
+        <!-- Puntitos repetidos -->
+        <img
+          src="img/Deco/Puntitos.png"
+          alt="Puntitos"
+          class="deco puntitos1"
+        />
+        <img
+          src="img/Deco/Puntitos.png"
+          alt="Puntitos"
+          class="deco puntitos2"
+        />
+        <img
+          src="img/Deco/Puntitos.png"
+          alt="Puntitos"
+          class="deco puntitos3"
+        />
+
+        <!-- Hojitas repetidas -->
+        <img src="img/Deco/hojita3.png" alt="Hojita" class="deco hojita1" />
+        <img src="img/Deco/hojita4.png" alt="Hojita" class="deco hojita2" />
+        <img src="img/Deco/hojita3.png" alt="Hojita" class="deco hojita3" />
+      </div>
+      <!-- Modal - Añade data-i18n a los elementos dinámicos -->
+      <div class="product-modal">
+        <div class="modal-content">
+          <span class="close-modal">&times;</span>
+          <div class="modal-image-container">
+            <div class="modal-image"></div>
+          </div>
+          <div class="modal-info">
+            <h2 class="modal-title" data-i18n-dynamic></h2>
+            <!-- Nuevo atributo -->
+            <p class="modal-description" data-i18n-dynamic></p>
+            <!-- Cambiado -->
+            <div class="modal-specs">
+              <p>
+                <strong data-i18n="spec_origin">Origin:</strong>
+                <span class="origin" data-i18n-dynamic></span>
+                <!-- Cambiado -->
+              </p>
+              <p>
+                <strong data-i18n="spec_variety">Variety:</strong>
+                <span class="variety" data-i18n-dynamic></span>
+              </p>
+              <p>
+                <strong data-i18n="spec_season">Season:</strong>
+                <span class="season" data-i18n-dynamic></span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Otras secciones (AboutUs, MissionVision, etc.) -->
+    <section
+      id="assurance"
+      class="assurance-section"
+      data-i18n="assurance.section"
+    >
+      <div class="assurance-content">
+        <div class="assurance-text">
+          <h2 class="section-title" data-i18n="assurance.title">Assurance</h2>
+          <div class="text-content">
+            <p data-i18n="assurance.text1">
+              We are an excellent quality and service oriented company and our
+              goal is not only to offer our services and products to our
+              customers but also to have an amicable business relationship with
+              them.
+            </p>
+            <p data-i18n="assurance.text2">
+              We maintain a very close relationship with our providers and
+              growers counting on them as the first link of the food chain that
+              we have created through the point of sale.
+            </p>
+          </div>
+        </div>
+
+        <div class="assurance-features">
+          <!-- Food Safety Card -->
+          <div class="feature-card" data-i18n="assurance.foodSafety.card">
+            <div
+              class="card-hover"
+              data-i18n="assurance.foodSafety.hoverContent"
+            >
+              <img
+                src="img/foodSafety.png"
+                alt="Food Safety Certification"
+                data-i18n="alt.assurance.foodSafetyCert"
+              />
+              <p data-i18n="assurance.foodSafety.hoverText">
+                Our Packing Facility and Ranches are either Primus GFS Certified
+                or adhere to the Global GAP standards.
+              </p>
+            </div>
+            <div class="icon-container">
+              <img
+                src="img/icono1.png"
+                alt="Food Safety"
+                class="card-icon"
+                data-i18n="alt.assurance.foodSafetyIcon"
+              />
+            </div>
+            <h3 data-i18n="assurance.foodSafety.title">FOOD SAFETY</h3>
+          </div>
+
+          <!-- Quality Card -->
+          <div class="feature-card" data-i18n="assurance.quality.card">
+            <div class="card-hover" data-i18n="assurance.quality.hoverContent">
+              <p data-i18n="assurance.quality.hoverText">
+                Our commitment to quality is deeply ingrained in our DNA. In the
+                competitive and demanding industry we operate in, we have
+                successfully established a brand of products that prioritize the
+                utmost quality in our packed and imported commodities.
+              </p>
+            </div>
+            <div class="icon-container">
+              <img
+                src="img/icono2.png"
+                alt="Quality"
+                class="card-icon"
+                data-i18n="alt.assurance.qualityIcon"
+              />
+            </div>
+            <h3 data-i18n="assurance.quality.title">QUALITY</h3>
+          </div>
+        </div>
+
+        <div class="certification-text">
+          <p data-i18n="assurance.certificationText">
+            All our overseas providers are either GAP-certified or Primus
+            Lab-certified, demonstrating our unwavering commitment to food
+            safety. Furthermore, our company is a member of GSI US, ensuring
+            compliance with all regulations established by this esteemed
+            organization.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resto de secciones -->
+    <section
+      id="contact"
+      class="contact"
+      data-i18n="contact.section"
+      style="background-color: #f3f5d7"
+    >
+      <div class="contact-container">
+        <h2 class="contact-title" data-i18n="contact.title">Contact</h2>
+
+        <div class="contact-content">
+          <!-- Columna izquierda - Información de contacto -->
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt contact-icon"></i>
+              <div>
+                <h3 data-i18n="contact.warehouse">Warehouse Address</h3>
+                <p>28375 SW 197 Ave Homestead, FL 33030, USA</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <i class="fas fa-envelope contact-icon"></i>
+              <div>
+                <h3 data-i18n="contact.mailing">Mailing Address</h3>
+                <p>8181 NW S River Dr Lot-D443, Medley, FL 33166, USA</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <i class="fas fa-phone-alt contact-icon"></i>
+              <div>
+                <h3 data-i18n="contact.business">Business Info</h3>
+                <p>+1 305 2461333</p>
+                <p>sales@arproduce.us</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <i class="fas fa-user-tie contact-icon"></i>
+              <div>
+                <h3 data-i18n="contact.management">Management</h3>
+                <p>
+                  <strong>Frank Martinez</strong> (Procurement, Sales, Owner)
+                </p>
+                <p>+1 7862295766</p>
+                <p>frank@arproduce.us</p>
+
+                <p><strong>Diana Martinez</strong> (Accounting)</p>
+                <p>accounting@arproduce.us</p>
+              </div>
+            </div>
+
+            <div class="social-icons">
+              <a href="#" class="social-icon" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Columna derecha - Formulario y mapa -->
+          <div class="contact-action">
+            <div class="action-text">
+              <h3 data-i18n="contact.action.title">Want to place an order?</h3>
+              <p data-i18n="contact.action.subtitle">
+                Contact us now and our team will assist you promptly.
+              </p>
+              <a
+                href="#contact-form"
+                class="contact-btn"
+                data-i18n="contact.action.button"
+                >Contact Us</a
+              >
+            </div>
+
+            <div class="contact-map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3592.244807525925!2d-80.5327229242666!3d25.80896337734883!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9bf3a2f6583e5%3A0x3a3a3a3a3a3a3a3a!2s28375%20SW%20197th%20Ave%2C%20Homestead%2C%20FL%2033030%2C%20USA!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus"
+                width="100%"
+                height="300"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      id="contact-form"
+      class="form-section"
+      style="background-color: #d2d2d200"
+      data-i18n="contact-section"
+    >
+      <div class="form-container">
+        <div class="form-info">
+          <div class="info-card">
+            <h2 class="form-title" data-i18n="contact.title">
+              Welcome to AR Produce!
+            </h2>
+            <p data-i18n="contact.description1">
+              We are committed to delivering fresh high-quality fruits directly
+              from our fields to your table.
+            </p>
+            <p data-i18n="contact.description2">
+              Fill out the form to start building a trustworthy and long-lasting
+              business relationship.
+            </p>
+          </div>
+        </div>
+        <div class="form-wrapper">
+          <form id="contactForm" class="modern-form" method="POST">
+            <input type="text" name="_honey" style="display: none" />
+            <!-- Campos visibles -->
+            <div class="form-group">
+              <input
+                type="text"
+                id="fullName"
+                name="name"
+                required
+                minlength="3"
+                maxlength="50"
+                pattern="[a-zA-Z ]+"
+                data-i18n-placeholder="contact.form.name"
+              />
+              <label for="fullName" data-i18n="contact.form.name"
+                >Full Name</label
+              >
+              <span
+                class="error-message"
+                id="fullName-error"
+                data-i18n="contact.errors.name"
+              ></span>
+            </div>
+
+            <div class="form-group">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                data-i18n-placeholder="contact.form.email"
+              />
+              <label for="email" data-i18n="contact.form.email">Email</label>
+              <span
+                class="error-message"
+                id="email-error"
+                data-i18n="contact.errors.email"
+              ></span>
+            </div>
+
+            <div class="form-group">
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                required
+                minlength="5"
+                maxlength="100"
+                data-i18n-placeholder="contact.form.subject"
+              />
+              <label for="subject" data-i18n="contact.form.subject"
+                >Subject</label
+              >
+              <span
+                class="error-message"
+                id="subject-error"
+                data-i18n="contact.errors.subject"
+              ></span>
+            </div>
+
+            <div class="form-group">
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+                minlength="10"
+                maxlength="500"
+                data-i18n-placeholder="contact.form.message"
+              ></textarea>
+              <label for="message" data-i18n="contact.form.message"
+                >Message</label
+              >
+              <span
+                class="error-message"
+                id="message-error"
+                data-i18n="contact.errors.message"
+              ></span>
+            </div>
+
+            <!-- Botón -->
+            <button type="submit" class="submit-btn" id="submitBtn">
+              <span class="btn-text" data-i18n="contact.form.submit"
+                >Send Message</span
+              >
+              <div class="loading-spinner hidden"></div>
+            </button>
+          </form>
+
+          <!-- Mensaje de éxito -->
+          <div id="success-message" class="success-message hidden">
+            <div class="message-content">
+              <h3 data-i18n="contact.success.title">Thank You!</h3>
+              <p data-i18n="contact.success.message">
+                Your message has been sent successfully.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Sección del logo e información de contacto -->
+        <div class="footer-logo-section">
+          <img
+            src="img/LogoAr.png"
+            alt="AR Produce Logo"
+            class="footer-logo"
+            data-i18n="alt.footer.logo"
+          />
+
+          <div class="contact-info">
+            <div class="contact-item">
+              <i
+                class="fas fa-map-marker-alt contact-icon"
+                data-i18n="footer.icons.address"
+              ></i>
+              <span data-i18n="footer.address"
+                >28375 SW 197 Ave Homestead, FL 33030, USA</span
+              >
+            </div>
+
+            <div class="contact-item">
+              <i
+                class="fas fa-phone-alt contact-icon"
+                data-i18n="footer.icons.phone"
+              ></i>
+              <span data-i18n="footer.phone">+1 305 2461333</span>
+            </div>
+
+            <div class="contact-item">
+              <i
+                class="fas fa-envelope contact-icon"
+                data-i18n="footer.icons.email"
+              ></i>
+              <span data-i18n="footer.email">sales@arproduce.us</span>
+            </div>
+
+            <div class="contact-item">
+              <i
+                class="fas fa-clock contact-icon"
+                data-i18n="footer.icons.hours"
+              ></i>
+              <span data-i18n="footer.hours"
+                >Lunes a Viernes: 8:00 AM - 8:00 PM</span
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Sección de enlaces rápidos -->
+        <div class="quick-links">
+          <h3 data-i18n="footer.quickLinks.title">Enlaces Rápidos</h3>
+          <ul>
+            <li>
+              <a href="#main" data-i18n="nav.home"
+                ><i
+                  class="fas fa-chevron-right"
+                  data-i18n="footer.icons.chevron"
+                ></i>
+                <span data-i18n="nav.home">Inicio</span></a
+              >
+            </li>
+            <li>
+              <a href="#about" data-i18n="nav.about"
+                ><i
+                  class="fas fa-chevron-right"
+                  data-i18n="footer.icons.chevron"
+                ></i>
+                <span data-i18n="nav.about">Nosotros</span></a
+              >
+            </li>
+            <li>
+              <a href="#products" data-i18n="nav.products"
+                ><i
+                  class="fas fa-chevron-right"
+                  data-i18n="footer.icons.chevron"
+                ></i>
+                <span data-i18n="nav.products">Productos</span></a
+              >
+            </li>
+            <li>
+              <a href="#assurance" data-i18n="nav.assurance"
+                ><i
+                  class="fas fa-chevron-right"
+                  data-i18n="footer.icons.chevron"
+                ></i>
+                <span data-i18n="nav.assurance">Garantía</span></a
+              >
+            </li>
+            <li>
+              <a href="#contact" data-i18n="nav.contact"
+                ><i
+                  class="fas fa-chevron-right"
+                  data-i18n="footer.icons.chevron"
+                ></i>
+                <span data-i18n="nav.contact">Contacto</span></a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Sección de redes sociales -->
+        <div class="quick-links">
+          <h3 data-i18n="footer.social.title">Síguenos</h3>
+          <ul>
+            <li>
+              <a href="#" data-i18n="footer.social.instagram"
+                ><i
+                  class="fab fa-instagram"
+                  data-i18n="footer.icons.instagram"
+                ></i>
+                <span data-i18n="footer.social.instagram">Instagram</span></a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+          <p data-i18n="footer.copyright">
+            &copy; 2023 AR Produce & Trucking Corp. Todos los derechos
+            reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <script src="js/deco.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/Idioma.js"></script>
+    <script src="js/assurance.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/mision.js"></script>
+    <script src="js/animation.js"></script>
+    <script src="js/about.js"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+    <!-- Para internacionalización -->
+  </body>
+</html>

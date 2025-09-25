@@ -1,0 +1,135 @@
+/* Mission & Vision - Spaced Design */
+.mission-section {
+  background-color: #e8f9b0;
+  padding: 100px 5%;
+  position: relative;
+}
+
+.mission-vision-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 90px; /* space between columns */
+  flex-wrap: wrap;
+}
+
+.mission-vision-item {
+  flex: 1;
+  min-width: 320px;
+  max-width: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 40px; /* extra space below */
+}
+
+.card-icon {
+  font-size: 2.8rem; 
+  margin-bottom: 1%;
+  color: #276815;
+  transition: all 0.4s ease;
+}
+
+.mission-vision-item:hover .card-icon {
+  transform: scale(1.15);
+  color: #1B5E20;
+}
+
+.mission-vision-item h2 {
+  color: #0f511c;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: 600;
+  position: relative;
+  letter-spacing: 0.5px;
+  font-family: 'Ralsteda', sans-serif; /* Apply Ralsteda */
+}
+
+.mission-vision-item h2::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, rgba(76,175,80,0.8), rgba(46,125,50,0.8));
+  border-radius: 3px;
+}
+
+.mission-vision-card {
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 40px 35px;
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  margin-top: 20px; 
+}
+
+.mission-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.18), rgba(220,255,220,0.1));
+}
+
+.vision-card {
+  background: linear-gradient(135deg, rgba(255,255,255,0.18), rgba(220,240,255,0.1));
+}
+
+.mission-vision-card p {
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.mission-vision-item:hover .mission-vision-card {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .mission-section {
+    padding: 80px 2%;
+  }
+  .mission-vision-item {
+    min-width: 60%;
+    margin-bottom: 50px;
+  }
+  .card-icon {
+    font-size: 2.5rem;
+  }
+  .mission-vision-item h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .mission-vision-container {
+    gap: 50px;
+  }
+  .mission-vision-card {
+    padding: 35px 30px;
+  }
+}
+
+@media (max-width: 576px) {
+  .mission-section {
+    padding: 60px 5%;
+  }
+  .mission-vision-container {
+    gap: 20px;
+  }
+  .mission-vision-item {
+    min-width: 100%;
+  }
+  .mission-vision-card p {
+    font-size: 1.05rem;
+  }
+}
